@@ -1,1 +1,1 @@
-Welcome to the qt-nirs wiki!
+Welcome to the QT-NIRS wiki!
