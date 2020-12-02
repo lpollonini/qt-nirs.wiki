@@ -6,15 +6,38 @@
 
 Vendor tools aimed to the quality assurance rely on the calibration process to enhance the *signal-to-noise ratio* (SNR). This process optimizes the fNIRS optodes gain at the beginning of the data collection. However, the optodes-scalp coupling is likely to change as the subject goes through the experimental tasks.
 
-# Download and installation
+* Graphical feedback for the quality assessment of fNIRS scans.
+* Compatible with .nirs and .snirf file formats.
+* Hardware-independent implementation.
+* GUI- and script-based operation.
+* Individual and group quality report.
+* Interface with Homer and Brain AnalyzIR toolboxes.
 
-## Requirements
+# Installation
 
+The recommended way to install QT-NIRS is by cloning the repository. This will allow you to have a copy of the repository and also *pull* the most recent changes to your local installation.
 
+1. Start Git Bash.
+
+2. Change the working folder to the desired directory.
+   1. `cd c:/my_repos/` 
+
+3. Clone the repository using the URL 
+   1. `git clone https://github.com/lpollonini/qt-nirs.git qtnirs_local` 
+
+4. Now you have a local copy of QT-NIRS in the `c:/my_repos/qtnirs_local`.
+
+5. Once the repository is cloned, start MATLAB, change the working directory to you local copy of QT-NIRS, and from the command window run `>> qtnir` to start the GUI.
+
+Requirements:
+
+* MATLAB 2019 or higher
 
 # Example of use
 
+The Graphical User Interface (GUI) of QT-NIRS is made of three components: the loader, visualizer and channel selection windows.
 
+![QT-NIRS GUI](C:\qtnirs_wiki\img\qtnirs_gui.png "QT-NIRS GUI")
 
 # Advanced mode
 
