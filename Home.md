@@ -37,7 +37,7 @@ Requirements:
 
 The Graphical User Interface (GUI) of QT-NIRS is made of three components: the loader, visualizer and channel selection windows.
 
-![QT-NIRS GUI](img/qtnirs_gui.png "QT-NIRS GUI")
+<img src="img/qtnirs_gui.png" alt="QT-NIRS GUI" title="QT-NIRS GUI" style="zoom:50%;" />
 
 # Advanced mode
 
