@@ -39,7 +39,6 @@ The Graphical User Interface (GUI) of QT-NIRS is made of three components: the l
 
 <img src="img/qtnirs_gui.png" alt="QT-NIRS GUI" title="QT-NIRS GUI" style="zoom:50%;" />
 
-![Visualizer](img/qtnirs_mainWindow.png)
 # Advanced mode
 
 
