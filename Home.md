@@ -35,19 +35,19 @@ Requirements:
 
 # Example of use
 
-The Graphical User Interface (GUI) of QT-NIRS is made of three components: 
+The Graphical User Interface (GUI) of QT-NIRS is made of three components: the loader window, the visualizer window, and the channel selection window (from left to right in the figure).
 
-* Loader window
+![QT-NIRS windows](C:\qt-nirs.wiki\img\qtnirs_threeWindows.png)
 
-![Loader ](img/qtnirs_gui.png "QT-NIRS GUI")
+The loader windows allows the user to import a scan (.nirs or .snirf), adjust the filtering  and processing parameters for computing the quality metrics, and run the quality assessment over the selected scan. After computing the quality metrics is done, the results can be graphical represented by using the visualizer window. 
 
-* Visualizer window
+The visualizer windows displays four panels to show the SCI, PSP and SQ results, and the inspector panel. Results from SCI and PSP (displayed in the first two panels, from the top) are represented as binary images/matrices. Within each image/matrix, a pixel represents a time window (with a user-specified duration) and its color encodes whether that pixel is considered *good* (white) or *bad* (black), according the metric displayed. The inspector panel is a dynamic tool for exploring the filtered signals of a particular channel for the whole recording or for a specific window. Users can activate the inspector mode by clicking on the *Inspect* button and a crosshair cursor will be enabled to select a channel to explore. The exploration of filtered signals can be done at window or channel level by using the left or right click of the mouse.
 
-![Visualizer](img/qtnirs_mainWindow.png)
+The channel selection window display a bar chart where channels are represented by bars, and their quality is encoded by the width of its bar. The user can set a desired quality level for the scan through the vertical slider tool (next to bar chart). By changing this quality threshold, the user can be informed about what channels are above (green) or below (grey) the threshold (dashed red line). The quality threshold is saved only after the *Save* button is pressed.
 
-* Channel selection window 
+![Loading a file](C:\qt-nirs.wiki\img\LoadScan.gif)
 
-![Visualizer](img/qtnirs_gui_channelSelection.png)
+For SCI, PSP, and SQ panels the Y-axis represents all the panels, the X-axis represents time
 
 # Advanced mode
 
