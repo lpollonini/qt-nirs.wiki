@@ -37,7 +37,7 @@ Requirements:
 
 The Graphical User Interface (GUI) of QT-NIRS is made of three components: the loader window, the visualizer window, and the channel selection window (from left to right in the figure).
 
-![QT-NIRS windows](qtnirs_threeWindows.png)
+![QT-NIRS windows](img/qtnirs_threeWindows.png)
 
 The loader windows allows the user to import a scan (.nirs or .snirf), adjust the filtering  and processing parameters for computing the quality metrics, and run the quality assessment over the selected scan. After computing the quality metrics is done, the results can be graphical represented by using the visualizer window. 
 
@@ -45,7 +45,7 @@ The visualizer windows displays four panels to show the SCI, PSP and SQ results,
 
 The channel selection window display a bar chart where channels are represented by bars, and their quality is encoded by the width of its bar. The user can set a desired quality level for the scan through the vertical slider tool (next to bar chart). By changing this quality threshold, the user can be informed about what channels are above (green) or below (grey) the threshold (dashed red line). The quality threshold is saved only after the *Save* button is pressed.
 
-![Loading a file](LoadScan.gif)
+![Loading a file](img/LoadScan.gif)
 
 For SCI, PSP, and SQ panels the Y-axis represents all the panels, the X-axis represents time
 
