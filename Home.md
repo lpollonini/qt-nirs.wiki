@@ -53,7 +53,9 @@ For SCI, PSP, and SQ panels the Y-axis represents all the panels, the X-axis rep
 
 
 
-# Integration with Homer and Brain AnalayzIR
+# QT-NIRS as a Brain AnalyzIR job
+
+
 
 
 
