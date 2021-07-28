@@ -56,7 +56,9 @@ For SCI, PSP, and SQ panels the Y-axis represents all the panels, the X-axis rep
 # QT-NIRS as a Brain AnalyzIR job
 
 Prerequisites:
+
 a) Copy the QT.m file to BrainAnalyzIR\+nirs\+modules\ folder
+
 b) Copy the @QTNirs folder to BrainAnalyzIR\+nirs\+core\ folder
 
 ```
