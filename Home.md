@@ -59,7 +59,7 @@ Prerequisites:
 a) Copy the QT.m file to BrainAnalyzIR\+nirs\+modules\ folder
 b) Copy the @QTNirs folder to BrainAnalyzIR\+nirs\+core\ folder
 
-`
+```
 %QUALITY assessment via QTNIRS job
 j = nirs.modules.QT();
 j.qThreshold =0.70;
@@ -81,7 +81,7 @@ for i=1:length(raw)
    fprintf('Scan:%i #BadChannels:%i\n',i,length(idxBadCh)/2);
    Hb_pruned(i).data(:,idxBadCh) = nan;
 end
-`
+```
 
 
 
