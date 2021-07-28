@@ -55,6 +55,33 @@ For SCI, PSP, and SQ panels the Y-axis represents all the panels, the X-axis rep
 
 # QT-NIRS as a Brain AnalyzIR job
 
+Prerequisites:
+a) Copy the QT.m file to BrainAnalyzIR\+nirs\+modules\ folder
+b) Copy the @QTNirs folder to BrainAnalyzIR\+nirs\+core\ folder
+
+`
+%QUALITY assessment via QTNIRS job
+j = nirs.modules.QT();
+j.qThreshold =0.70;
+j.fCut = [0.5 2.0];
+ScansQuality = j.run(raw);
+ScansQuality.drawGroup('sqmask');
+ScansQuality.drawGroup('bar');
+
+%BASIC processing pipeline
+job=nirs.modules.OpticalDensity;
+job = nirs.modules.BeerLambertLaw(job);
+Hb = job.run(raw);
+
+%CHANNEL PRUNING based on QTNIRS results
+Hb_pruned = Hb;
+for i=1:length(raw)
+   Hb(i) = Hb(i).sorted({'source', 'detector', 'type'});
+   idxBadCh = find(ScansQuality(i).qMats.MeasListAct==0);
+   fprintf('Scan:%i #BadChannels:%i\n',i,length(idxBadCh)/2);
+   Hb_pruned(i).data(:,idxBadCh) = nan;
+end
+`
 
 
 
