@@ -1,3 +1,8 @@
+### **UPDATE**: In order to read SNIRF files, QTNIRS uses the SNIRF class and methods from Homer3. This is a provisional measure to work with SNIRF while we work with an independent solution.
+
+
+***
+
 # What is QT-NIRS?
 
 **Q**uality **T**esting **NIRS** is a MATLAB-based tool for the quality control of fNIRS measurements after data acquisition. Based on the photoplethysmographic waveform of the raw fNIRS scans, QT-NIRS is able to identify high- and low-quality fNIRS data at a subject, channel, or time-window level. The data quality is quantified using two metrics: the *scalp coupling index* (SCI) and *peak spectral power* (PSP). After the quality control process, QT-NIRS can identify poor-quality data segments that can be corrected by external algorithms. Otherwise, QT-NIRS can select a subset of subjects (or channels) to be discarded from the analysis with the ultimate goal of reducing the number of spurious functional activations.
